@@ -1,0 +1,1001 @@
+review_id,user_id,business_id,stars,text,date
+r1,u260,biz_51,3,Just decent for the price.,2023-01-13
+r2,u93,biz_200,3,Neither good nor bad.,2023-07-08
+r3,u114,biz_78,5,Delicious and fantastic atmosphere.,2022-10-20
+r4,u133,biz_101,5,Delicious and fantastic atmosphere.,2023-05-28
+r5,u75,biz_60,2,Bad food and dirty environment.,2024-12-27
+r6,u221,biz_157,4,Delicious and fantastic atmosphere.,2024-08-28
+r7,u177,biz_33,4,Delicious and fantastic atmosphere.,2023-05-31
+r8,u237,biz_87,5,Absolutely loved it! Highly recommend.,2022-06-28
+r9,u151,biz_42,3,Average experience.,2022-08-02
+r10,u53,biz_70,3,Mediocre service but acceptable.,2023-12-03
+r11,u21,biz_176,5,Absolutely loved it! Highly recommend.,2022-06-14
+r12,u130,biz_161,3,Mediocre service but acceptable.,2023-08-05
+r13,u255,biz_110,5,Delicious and fantastic atmosphere.,2024-03-24
+r14,u187,biz_133,4,One of the best experiences I've had.,2025-04-09
+r15,u299,biz_17,3,Mediocre service but acceptable.,2024-03-21
+r16,u205,biz_16,2,Very disappointed with the quality.,2025-03-02
+r17,u270,biz_84,3,Average experience.,2024-11-17
+r18,u196,biz_176,5,Great customer service and friendly staff.,2023-07-13
+r19,u214,biz_198,5,Absolutely loved it! Highly recommend.,2023-04-10
+r20,u269,biz_78,3,"It was okay, nothing special.",2024-01-26
+r21,u7,biz_120,5,Great customer service and friendly staff.,2022-12-24
+r22,u83,biz_22,5,Delicious and fantastic atmosphere.,2024-10-07
+r23,u295,biz_162,4,Great customer service and friendly staff.,2024-01-01
+r24,u191,biz_163,2,Would not recommend at all.,2023-07-25
+r25,u100,biz_15,4,Great customer service and friendly staff.,2024-01-14
+r26,u250,biz_72,3,Neither good nor bad.,2025-01-07
+r27,u16,biz_119,3,"It was okay, nothing special.",2024-12-29
+r28,u46,biz_23,2,Terrible service and rude staff.,2023-01-05
+r29,u222,biz_193,4,Amazing service and food.,2024-08-08
+r30,u242,biz_66,3,Mediocre service but acceptable.,2022-04-30
+r31,u226,biz_56,2,Very disappointed with the quality.,2025-01-01
+r32,u233,biz_159,3,Average experience.,2025-04-24
+r33,u175,biz_13,4,Great customer service and friendly staff.,2024-12-13
+r34,u186,biz_129,2,Would not recommend at all.,2024-09-04
+r35,u291,biz_18,4,Great customer service and friendly staff.,2024-04-09
+r36,u73,biz_156,4,Amazing service and food.,2023-10-31
+r37,u224,biz_125,2,Terrible service and rude staff.,2023-05-16
+r38,u243,biz_164,3,Neither good nor bad.,2022-08-03
+r39,u110,biz_87,5,Absolutely loved it! Highly recommend.,2023-09-19
+r40,u90,biz_99,5,One of the best experiences I've had.,2024-10-17
+r41,u179,biz_43,5,Absolutely loved it! Highly recommend.,2022-05-26
+r42,u254,biz_1,2,Bad food and dirty environment.,2022-09-14
+r43,u19,biz_150,5,Great customer service and friendly staff.,2022-05-21
+r44,u22,biz_39,1,Very disappointed with the quality.,2025-02-15
+r45,u183,biz_95,2,Worst experience ever.,2024-04-10
+r46,u120,biz_3,5,Amazing service and food.,2024-03-11
+r47,u211,biz_106,3,Neither good nor bad.,2023-03-07
+r48,u124,biz_161,4,Absolutely loved it! Highly recommend.,2023-08-18
+r49,u59,biz_99,5,Great customer service and friendly staff.,2023-12-20
+r50,u66,biz_32,5,Great customer service and friendly staff.,2022-10-04
+r51,u136,biz_103,1,Bad food and dirty environment.,2022-06-24
+r52,u152,biz_136,3,Neither good nor bad.,2023-08-26
+r53,u29,biz_145,2,Terrible service and rude staff.,2023-08-15
+r54,u263,biz_124,1,Very disappointed with the quality.,2022-11-26
+r55,u220,biz_31,4,One of the best experiences I've had.,2023-08-31
+r56,u228,biz_181,2,Very disappointed with the quality.,2024-12-21
+r57,u273,biz_99,4,Delicious and fantastic atmosphere.,2022-09-11
+r58,u235,biz_17,4,Delicious and fantastic atmosphere.,2022-07-29
+r59,u205,biz_78,5,One of the best experiences I've had.,2024-05-24
+r60,u268,biz_108,1,Bad food and dirty environment.,2022-05-05
+r61,u288,biz_166,1,Very disappointed with the quality.,2023-06-06
+r62,u105,biz_95,2,Worst experience ever.,2024-02-17
+r63,u226,biz_76,1,Terrible service and rude staff.,2022-07-11
+r64,u252,biz_71,3,Average experience.,2022-07-10
+r65,u203,biz_69,4,Delicious and fantastic atmosphere.,2022-11-06
+r66,u92,biz_96,5,One of the best experiences I've had.,2024-11-16
+r67,u44,biz_6,1,Would not recommend at all.,2025-04-22
+r68,u252,biz_39,3,"It was okay, nothing special.",2025-04-25
+r69,u135,biz_171,3,Average experience.,2022-05-30
+r70,u223,biz_127,1,Worst experience ever.,2025-04-02
+r71,u60,biz_90,3,Neither good nor bad.,2024-11-03
+r72,u123,biz_58,3,"It was okay, nothing special.",2024-05-10
+r73,u191,biz_168,5,Great customer service and friendly staff.,2024-06-11
+r74,u186,biz_140,2,Would not recommend at all.,2023-01-24
+r75,u221,biz_117,3,Average experience.,2023-09-07
+r76,u177,biz_95,1,Worst experience ever.,2024-02-24
+r77,u225,biz_83,1,Terrible service and rude staff.,2022-11-09
+r78,u75,biz_98,3,"It was okay, nothing special.",2024-09-14
+r79,u29,biz_81,3,Average experience.,2023-04-05
+r80,u227,biz_12,5,Great customer service and friendly staff.,2023-08-19
+r81,u184,biz_164,3,Neither good nor bad.,2023-08-27
+r82,u66,biz_79,1,Bad food and dirty environment.,2022-06-05
+r83,u28,biz_1,1,Terrible service and rude staff.,2023-04-08
+r84,u173,biz_77,3,Just decent for the price.,2025-04-12
+r85,u40,biz_169,2,Terrible service and rude staff.,2022-12-27
+r86,u230,biz_18,5,Amazing service and food.,2024-12-14
+r87,u14,biz_119,3,Mediocre service but acceptable.,2022-10-26
+r88,u4,biz_177,1,Bad food and dirty environment.,2022-09-01
+r89,u243,biz_32,3,Just decent for the price.,2023-05-24
+r90,u86,biz_87,4,Amazing service and food.,2023-11-29
+r91,u57,biz_5,1,Would not recommend at all.,2024-11-14
+r92,u14,biz_182,2,Worst experience ever.,2023-08-11
+r93,u214,biz_84,2,Worst experience ever.,2022-06-05
+r94,u27,biz_63,2,Very disappointed with the quality.,2025-03-19
+r95,u188,biz_124,5,One of the best experiences I've had.,2023-08-22
+r96,u59,biz_93,2,Worst experience ever.,2024-03-29
+r97,u209,biz_57,4,Delicious and fantastic atmosphere.,2022-06-08
+r98,u279,biz_59,4,One of the best experiences I've had.,2024-06-14
+r99,u233,biz_114,1,Would not recommend at all.,2024-09-14
+r100,u51,biz_56,3,Mediocre service but acceptable.,2023-12-18
+r101,u196,biz_2,1,Would not recommend at all.,2023-10-28
+r102,u278,biz_103,4,One of the best experiences I've had.,2024-04-09
+r103,u170,biz_169,3,"It was okay, nothing special.",2024-06-05
+r104,u208,biz_52,5,Great customer service and friendly staff.,2024-03-10
+r105,u49,biz_105,3,"It was okay, nothing special.",2023-07-29
+r106,u46,biz_125,4,Absolutely loved it! Highly recommend.,2022-12-11
+r107,u123,biz_51,4,Delicious and fantastic atmosphere.,2025-03-17
+r108,u125,biz_187,4,Absolutely loved it! Highly recommend.,2024-02-18
+r109,u295,biz_56,5,Great customer service and friendly staff.,2023-03-10
+r110,u137,biz_117,1,Would not recommend at all.,2024-04-16
+r111,u135,biz_73,5,Absolutely loved it! Highly recommend.,2024-07-06
+r112,u59,biz_60,2,Would not recommend at all.,2023-04-21
+r113,u289,biz_3,3,Mediocre service but acceptable.,2024-04-02
+r114,u107,biz_99,2,Bad food and dirty environment.,2022-09-20
+r115,u232,biz_169,4,Delicious and fantastic atmosphere.,2024-09-29
+r116,u136,biz_170,2,Bad food and dirty environment.,2023-08-15
+r117,u204,biz_31,4,Delicious and fantastic atmosphere.,2024-07-23
+r118,u176,biz_169,2,Very disappointed with the quality.,2025-04-27
+r119,u235,biz_23,4,Great customer service and friendly staff.,2022-10-16
+r120,u9,biz_15,3,Average experience.,2023-03-30
+r121,u180,biz_20,1,Worst experience ever.,2023-11-08
+r122,u74,biz_55,4,Absolutely loved it! Highly recommend.,2023-01-17
+r123,u220,biz_31,4,Amazing service and food.,2024-03-02
+r124,u294,biz_117,2,Very disappointed with the quality.,2024-11-04
+r125,u142,biz_173,5,Delicious and fantastic atmosphere.,2024-06-13
+r126,u157,biz_39,2,Terrible service and rude staff.,2023-07-27
+r127,u38,biz_11,2,Very disappointed with the quality.,2024-08-07
+r128,u237,biz_180,4,Absolutely loved it! Highly recommend.,2023-09-15
+r129,u96,biz_37,2,Would not recommend at all.,2024-03-13
+r130,u83,biz_120,5,One of the best experiences I've had.,2024-02-09
+r131,u205,biz_23,4,One of the best experiences I've had.,2023-10-17
+r132,u203,biz_178,1,Would not recommend at all.,2024-10-25
+r133,u195,biz_159,3,Mediocre service but acceptable.,2025-04-20
+r134,u174,biz_110,5,Amazing service and food.,2022-12-15
+r135,u93,biz_146,4,Great customer service and friendly staff.,2023-09-28
+r136,u206,biz_26,3,"It was okay, nothing special.",2023-04-23
+r137,u293,biz_179,1,Very disappointed with the quality.,2022-05-25
+r138,u224,biz_175,4,Great customer service and friendly staff.,2023-08-11
+r139,u279,biz_7,5,Amazing service and food.,2023-03-18
+r140,u123,biz_157,4,One of the best experiences I've had.,2023-02-16
+r141,u286,biz_15,4,One of the best experiences I've had.,2023-06-06
+r142,u291,biz_104,1,Terrible service and rude staff.,2023-02-24
+r143,u221,biz_11,3,Average experience.,2024-11-16
+r144,u116,biz_74,1,Terrible service and rude staff.,2025-02-25
+r145,u243,biz_60,5,Delicious and fantastic atmosphere.,2023-06-10
+r146,u28,biz_169,5,Great customer service and friendly staff.,2022-07-02
+r147,u193,biz_199,4,One of the best experiences I've had.,2022-05-05
+r148,u253,biz_61,2,Terrible service and rude staff.,2022-06-08
+r149,u67,biz_24,1,Worst experience ever.,2022-11-24
+r150,u155,biz_168,1,Terrible service and rude staff.,2023-02-22
+r151,u279,biz_172,4,One of the best experiences I've had.,2022-10-20
+r152,u91,biz_54,3,"It was okay, nothing special.",2024-02-16
+r153,u138,biz_196,4,Amazing service and food.,2022-05-26
+r154,u168,biz_140,5,Delicious and fantastic atmosphere.,2024-09-18
+r155,u26,biz_127,1,Bad food and dirty environment.,2024-06-19
+r156,u129,biz_108,5,Delicious and fantastic atmosphere.,2022-09-15
+r157,u129,biz_16,2,Would not recommend at all.,2022-10-13
+r158,u71,biz_70,5,Absolutely loved it! Highly recommend.,2023-11-22
+r159,u56,biz_53,4,Great customer service and friendly staff.,2024-10-21
+r160,u68,biz_132,4,Amazing service and food.,2024-02-08
+r161,u200,biz_80,5,Delicious and fantastic atmosphere.,2023-07-09
+r162,u154,biz_62,1,Terrible service and rude staff.,2023-03-31
+r163,u159,biz_150,5,Amazing service and food.,2024-07-30
+r164,u174,biz_73,4,Great customer service and friendly staff.,2022-06-29
+r165,u106,biz_62,2,Worst experience ever.,2023-01-10
+r166,u290,biz_112,4,One of the best experiences I've had.,2024-01-22
+r167,u228,biz_156,5,Absolutely loved it! Highly recommend.,2023-03-26
+r168,u232,biz_122,5,Amazing service and food.,2025-02-12
+r169,u181,biz_102,5,One of the best experiences I've had.,2022-05-19
+r170,u162,biz_157,2,Very disappointed with the quality.,2023-01-25
+r171,u96,biz_46,5,Delicious and fantastic atmosphere.,2024-02-11
+r172,u246,biz_189,5,One of the best experiences I've had.,2025-02-21
+r173,u233,biz_76,5,Delicious and fantastic atmosphere.,2024-07-10
+r174,u23,biz_173,4,Absolutely loved it! Highly recommend.,2022-06-10
+r175,u29,biz_44,5,Delicious and fantastic atmosphere.,2022-11-06
+r176,u215,biz_60,1,Worst experience ever.,2023-06-08
+r177,u258,biz_59,3,"It was okay, nothing special.",2024-07-09
+r178,u171,biz_5,4,Absolutely loved it! Highly recommend.,2022-10-08
+r179,u75,biz_135,3,Mediocre service but acceptable.,2022-07-04
+r180,u183,biz_177,3,Just decent for the price.,2023-09-01
+r181,u200,biz_11,1,Terrible service and rude staff.,2022-09-29
+r182,u2,biz_188,1,Terrible service and rude staff.,2025-04-07
+r183,u174,biz_79,3,Average experience.,2022-07-04
+r184,u141,biz_81,4,Amazing service and food.,2025-01-08
+r185,u189,biz_142,4,Amazing service and food.,2024-01-26
+r186,u70,biz_48,5,Amazing service and food.,2024-06-09
+r187,u44,biz_38,5,Absolutely loved it! Highly recommend.,2024-03-25
+r188,u226,biz_44,3,Just decent for the price.,2023-12-09
+r189,u264,biz_179,5,Delicious and fantastic atmosphere.,2024-04-06
+r190,u245,biz_184,2,Terrible service and rude staff.,2024-07-29
+r191,u153,biz_77,2,Bad food and dirty environment.,2022-08-06
+r192,u123,biz_28,4,Delicious and fantastic atmosphere.,2023-07-03
+r193,u100,biz_100,4,Great customer service and friendly staff.,2024-05-29
+r194,u109,biz_12,1,Terrible service and rude staff.,2023-03-10
+r195,u104,biz_12,2,Very disappointed with the quality.,2025-04-07
+r196,u209,biz_151,4,Great customer service and friendly staff.,2023-01-09
+r197,u48,biz_101,4,Amazing service and food.,2025-02-15
+r198,u138,biz_162,5,One of the best experiences I've had.,2024-01-04
+r199,u3,biz_147,1,Bad food and dirty environment.,2024-07-12
+r200,u104,biz_175,1,Would not recommend at all.,2023-12-08
+r201,u300,biz_56,5,One of the best experiences I've had.,2025-02-22
+r202,u232,biz_29,4,One of the best experiences I've had.,2022-05-18
+r203,u117,biz_85,4,Great customer service and friendly staff.,2023-05-26
+r204,u176,biz_63,4,One of the best experiences I've had.,2025-04-20
+r205,u14,biz_145,3,"It was okay, nothing special.",2022-07-19
+r206,u93,biz_171,2,Worst experience ever.,2023-02-20
+r207,u62,biz_200,5,One of the best experiences I've had.,2022-09-19
+r208,u44,biz_122,3,Average experience.,2023-08-13
+r209,u147,biz_36,1,Very disappointed with the quality.,2023-07-23
+r210,u52,biz_124,3,Just decent for the price.,2023-04-21
+r211,u154,biz_119,4,Amazing service and food.,2023-04-01
+r212,u261,biz_52,3,Neither good nor bad.,2023-09-06
+r213,u278,biz_192,1,Very disappointed with the quality.,2025-03-29
+r214,u11,biz_11,1,Very disappointed with the quality.,2024-06-12
+r215,u81,biz_164,1,Worst experience ever.,2025-01-13
+r216,u257,biz_96,5,Absolutely loved it! Highly recommend.,2025-03-09
+r217,u23,biz_143,5,Amazing service and food.,2024-07-29
+r218,u266,biz_55,4,One of the best experiences I've had.,2023-03-18
+r219,u154,biz_111,2,Very disappointed with the quality.,2024-05-11
+r220,u77,biz_122,5,Absolutely loved it! Highly recommend.,2023-12-27
+r221,u82,biz_174,4,Delicious and fantastic atmosphere.,2022-09-06
+r222,u37,biz_14,5,Great customer service and friendly staff.,2024-06-22
+r223,u194,biz_168,1,Bad food and dirty environment.,2023-01-06
+r224,u53,biz_119,1,Would not recommend at all.,2022-09-06
+r225,u240,biz_53,3,Mediocre service but acceptable.,2022-09-05
+r226,u135,biz_118,1,Bad food and dirty environment.,2022-09-18
+r227,u86,biz_13,3,"It was okay, nothing special.",2024-03-26
+r228,u131,biz_71,5,Great customer service and friendly staff.,2023-02-03
+r229,u147,biz_166,3,Just decent for the price.,2022-06-14
+r230,u17,biz_62,4,Absolutely loved it! Highly recommend.,2023-01-16
+r231,u289,biz_75,1,Terrible service and rude staff.,2024-02-23
+r232,u152,biz_146,2,Worst experience ever.,2024-07-10
+r233,u120,biz_7,2,Would not recommend at all.,2024-05-26
+r234,u111,biz_14,4,Absolutely loved it! Highly recommend.,2024-08-13
+r235,u250,biz_97,5,Delicious and fantastic atmosphere.,2024-05-14
+r236,u104,biz_112,2,Very disappointed with the quality.,2022-10-01
+r237,u295,biz_199,2,Bad food and dirty environment.,2024-05-20
+r238,u125,biz_113,2,Would not recommend at all.,2023-01-20
+r239,u168,biz_3,5,Amazing service and food.,2023-10-03
+r240,u185,biz_40,5,One of the best experiences I've had.,2024-11-29
+r241,u72,biz_109,4,Amazing service and food.,2022-05-02
+r242,u49,biz_200,5,Great customer service and friendly staff.,2024-10-21
+r243,u40,biz_80,5,Great customer service and friendly staff.,2023-08-22
+r244,u40,biz_73,3,Just decent for the price.,2024-03-08
+r245,u174,biz_20,2,Bad food and dirty environment.,2023-06-17
+r246,u170,biz_109,3,Average experience.,2025-04-19
+r247,u283,biz_28,1,Bad food and dirty environment.,2022-11-05
+r248,u94,biz_130,5,Amazing service and food.,2025-03-04
+r249,u75,biz_79,1,Would not recommend at all.,2023-09-03
+r250,u148,biz_81,5,Delicious and fantastic atmosphere.,2023-04-28
+r251,u234,biz_87,3,Just decent for the price.,2025-04-22
+r252,u277,biz_67,4,One of the best experiences I've had.,2022-06-18
+r253,u222,biz_166,5,One of the best experiences I've had.,2025-01-12
+r254,u233,biz_37,4,Delicious and fantastic atmosphere.,2022-12-18
+r255,u114,biz_110,5,Amazing service and food.,2023-07-26
+r256,u22,biz_9,4,Great customer service and friendly staff.,2022-06-28
+r257,u206,biz_43,5,Delicious and fantastic atmosphere.,2022-06-07
+r258,u234,biz_81,1,Worst experience ever.,2023-05-15
+r259,u202,biz_57,1,Would not recommend at all.,2024-08-03
+r260,u96,biz_59,5,One of the best experiences I've had.,2024-03-07
+r261,u48,biz_11,2,Bad food and dirty environment.,2023-11-10
+r262,u13,biz_87,4,Great customer service and friendly staff.,2024-08-11
+r263,u291,biz_152,2,Bad food and dirty environment.,2023-11-19
+r264,u248,biz_45,4,Absolutely loved it! Highly recommend.,2023-12-03
+r265,u281,biz_73,3,Just decent for the price.,2022-10-04
+r266,u296,biz_122,5,Great customer service and friendly staff.,2023-10-07
+r267,u108,biz_157,1,Terrible service and rude staff.,2022-07-02
+r268,u27,biz_100,2,Very disappointed with the quality.,2024-11-05
+r269,u80,biz_137,5,Amazing service and food.,2022-11-25
+r270,u174,biz_155,2,Bad food and dirty environment.,2022-08-31
+r271,u64,biz_86,2,Very disappointed with the quality.,2024-08-23
+r272,u105,biz_185,2,Terrible service and rude staff.,2025-02-11
+r273,u229,biz_7,4,Absolutely loved it! Highly recommend.,2023-11-10
+r274,u154,biz_113,4,One of the best experiences I've had.,2023-11-08
+r275,u141,biz_145,5,Absolutely loved it! Highly recommend.,2022-12-03
+r276,u184,biz_76,1,Terrible service and rude staff.,2024-12-09
+r277,u283,biz_8,2,Very disappointed with the quality.,2022-09-02
+r278,u82,biz_200,5,Amazing service and food.,2023-11-12
+r279,u168,biz_158,5,Great customer service and friendly staff.,2023-06-19
+r280,u26,biz_128,2,Worst experience ever.,2023-12-06
+r281,u73,biz_38,2,Terrible service and rude staff.,2024-09-14
+r282,u184,biz_102,1,Would not recommend at all.,2023-03-29
+r283,u235,biz_173,5,One of the best experiences I've had.,2022-06-04
+r284,u187,biz_192,4,Absolutely loved it! Highly recommend.,2022-12-08
+r285,u98,biz_183,5,Absolutely loved it! Highly recommend.,2022-06-29
+r286,u271,biz_67,1,Bad food and dirty environment.,2022-08-17
+r287,u270,biz_184,5,One of the best experiences I've had.,2023-04-24
+r288,u5,biz_105,3,Neither good nor bad.,2023-06-27
+r289,u278,biz_29,1,Bad food and dirty environment.,2023-07-26
+r290,u198,biz_36,5,Great customer service and friendly staff.,2024-03-13
+r291,u153,biz_154,3,"It was okay, nothing special.",2024-04-23
+r292,u31,biz_59,5,Delicious and fantastic atmosphere.,2024-04-13
+r293,u93,biz_153,2,Worst experience ever.,2025-02-20
+r294,u145,biz_136,5,Amazing service and food.,2023-04-24
+r295,u225,biz_132,3,"It was okay, nothing special.",2023-12-24
+r296,u222,biz_141,4,Delicious and fantastic atmosphere.,2022-08-12
+r297,u178,biz_177,1,Bad food and dirty environment.,2022-12-21
+r298,u192,biz_27,1,Bad food and dirty environment.,2023-01-23
+r299,u78,biz_197,3,Just decent for the price.,2024-12-05
+r300,u143,biz_73,3,Average experience.,2023-07-27
+r301,u26,biz_161,5,Absolutely loved it! Highly recommend.,2022-07-27
+r302,u163,biz_46,5,Delicious and fantastic atmosphere.,2022-05-22
+r303,u103,biz_132,3,Average experience.,2024-05-18
+r304,u290,biz_122,2,Very disappointed with the quality.,2024-08-26
+r305,u78,biz_13,2,Terrible service and rude staff.,2024-03-25
+r306,u272,biz_193,3,Neither good nor bad.,2024-06-29
+r307,u285,biz_160,4,Absolutely loved it! Highly recommend.,2023-12-30
+r308,u179,biz_127,4,One of the best experiences I've had.,2023-10-04
+r309,u253,biz_4,4,Absolutely loved it! Highly recommend.,2023-02-19
+r310,u226,biz_150,1,Bad food and dirty environment.,2022-12-29
+r311,u186,biz_32,4,Absolutely loved it! Highly recommend.,2024-09-24
+r312,u73,biz_29,2,Worst experience ever.,2023-12-08
+r313,u199,biz_8,3,Average experience.,2024-11-22
+r314,u7,biz_69,1,Very disappointed with the quality.,2025-04-22
+r315,u77,biz_178,4,Great customer service and friendly staff.,2022-07-21
+r316,u12,biz_3,2,Would not recommend at all.,2025-02-04
+r317,u70,biz_29,2,Very disappointed with the quality.,2024-04-25
+r318,u31,biz_101,2,Bad food and dirty environment.,2023-11-06
+r319,u184,biz_195,4,One of the best experiences I've had.,2022-06-21
+r320,u277,biz_120,3,"It was okay, nothing special.",2023-11-16
+r321,u162,biz_31,1,Worst experience ever.,2025-02-23
+r322,u37,biz_88,5,One of the best experiences I've had.,2024-12-13
+r323,u287,biz_173,2,Worst experience ever.,2024-11-07
+r324,u25,biz_97,2,Terrible service and rude staff.,2022-12-19
+r325,u260,biz_20,3,Just decent for the price.,2022-06-11
+r326,u265,biz_3,3,Mediocre service but acceptable.,2022-12-25
+r327,u91,biz_77,5,One of the best experiences I've had.,2023-11-28
+r328,u289,biz_11,4,Delicious and fantastic atmosphere.,2024-06-12
+r329,u160,biz_109,2,Terrible service and rude staff.,2024-01-11
+r330,u244,biz_191,2,Worst experience ever.,2025-03-12
+r331,u37,biz_78,1,Bad food and dirty environment.,2023-07-31
+r332,u216,biz_168,2,Would not recommend at all.,2023-11-27
+r333,u299,biz_58,3,Neither good nor bad.,2024-09-23
+r334,u18,biz_159,3,Neither good nor bad.,2023-10-01
+r335,u213,biz_91,5,Great customer service and friendly staff.,2022-11-03
+r336,u293,biz_181,1,Worst experience ever.,2023-09-22
+r337,u73,biz_18,5,Absolutely loved it! Highly recommend.,2023-09-21
+r338,u29,biz_32,5,Great customer service and friendly staff.,2023-11-24
+r339,u179,biz_70,2,Would not recommend at all.,2023-07-13
+r340,u237,biz_58,2,Would not recommend at all.,2024-07-12
+r341,u230,biz_196,3,Neither good nor bad.,2023-09-30
+r342,u21,biz_132,1,Very disappointed with the quality.,2022-08-24
+r343,u58,biz_106,4,Delicious and fantastic atmosphere.,2023-12-30
+r344,u249,biz_28,5,Delicious and fantastic atmosphere.,2024-11-01
+r345,u222,biz_74,3,Neither good nor bad.,2023-03-10
+r346,u95,biz_184,5,Great customer service and friendly staff.,2023-05-13
+r347,u48,biz_5,2,Very disappointed with the quality.,2024-04-05
+r348,u77,biz_111,4,Amazing service and food.,2023-11-18
+r349,u80,biz_172,3,"It was okay, nothing special.",2024-03-13
+r350,u124,biz_26,2,Bad food and dirty environment.,2023-07-04
+r351,u150,biz_167,3,Average experience.,2024-06-04
+r352,u231,biz_66,4,Delicious and fantastic atmosphere.,2025-02-10
+r353,u78,biz_172,3,Mediocre service but acceptable.,2023-08-17
+r354,u19,biz_112,1,Terrible service and rude staff.,2022-09-13
+r355,u229,biz_185,1,Would not recommend at all.,2025-03-07
+r356,u228,biz_43,5,Great customer service and friendly staff.,2023-04-29
+r357,u297,biz_6,3,Average experience.,2024-04-22
+r358,u136,biz_31,3,"It was okay, nothing special.",2023-07-31
+r359,u131,biz_174,3,Just decent for the price.,2022-09-23
+r360,u113,biz_65,3,Neither good nor bad.,2023-12-01
+r361,u293,biz_166,5,Great customer service and friendly staff.,2024-11-23
+r362,u193,biz_167,5,Delicious and fantastic atmosphere.,2023-10-05
+r363,u10,biz_189,3,Mediocre service but acceptable.,2022-05-03
+r364,u86,biz_13,2,Worst experience ever.,2024-11-26
+r365,u61,biz_135,2,Very disappointed with the quality.,2023-03-14
+r366,u17,biz_105,5,Great customer service and friendly staff.,2024-07-30
+r367,u258,biz_194,1,Bad food and dirty environment.,2022-07-15
+r368,u101,biz_14,2,Very disappointed with the quality.,2022-10-24
+r369,u145,biz_173,4,Great customer service and friendly staff.,2022-11-15
+r370,u287,biz_30,5,Delicious and fantastic atmosphere.,2023-12-16
+r371,u298,biz_175,4,Absolutely loved it! Highly recommend.,2023-04-27
+r372,u224,biz_175,4,Amazing service and food.,2025-03-20
+r373,u115,biz_42,3,Mediocre service but acceptable.,2022-09-30
+r374,u208,biz_180,1,Very disappointed with the quality.,2023-03-04
+r375,u218,biz_138,2,Bad food and dirty environment.,2024-07-05
+r376,u272,biz_139,2,Would not recommend at all.,2024-03-17
+r377,u109,biz_36,4,Absolutely loved it! Highly recommend.,2023-02-07
+r378,u3,biz_182,5,Absolutely loved it! Highly recommend.,2024-11-09
+r379,u19,biz_159,1,Worst experience ever.,2024-10-24
+r380,u161,biz_20,5,Delicious and fantastic atmosphere.,2022-06-23
+r381,u155,biz_57,3,Just decent for the price.,2024-08-27
+r382,u262,biz_96,5,One of the best experiences I've had.,2023-06-24
+r383,u211,biz_27,5,Great customer service and friendly staff.,2024-03-07
+r384,u280,biz_126,4,Great customer service and friendly staff.,2022-06-13
+r385,u151,biz_73,1,Terrible service and rude staff.,2023-09-05
+r386,u292,biz_76,5,Absolutely loved it! Highly recommend.,2022-11-16
+r387,u196,biz_32,4,Absolutely loved it! Highly recommend.,2023-09-11
+r388,u61,biz_154,4,Absolutely loved it! Highly recommend.,2025-04-03
+r389,u178,biz_15,1,Very disappointed with the quality.,2024-03-24
+r390,u22,biz_159,1,Would not recommend at all.,2022-08-03
+r391,u186,biz_114,4,Delicious and fantastic atmosphere.,2023-09-14
+r392,u280,biz_132,4,Amazing service and food.,2022-05-22
+r393,u18,biz_31,4,Delicious and fantastic atmosphere.,2023-01-14
+r394,u22,biz_136,3,Just decent for the price.,2022-12-24
+r395,u183,biz_175,2,Terrible service and rude staff.,2023-12-07
+r396,u157,biz_12,4,Delicious and fantastic atmosphere.,2023-05-07
+r397,u177,biz_77,1,Bad food and dirty environment.,2024-12-01
+r398,u56,biz_71,1,Would not recommend at all.,2024-07-10
+r399,u52,biz_191,1,Worst experience ever.,2024-08-24
+r400,u27,biz_3,2,Terrible service and rude staff.,2023-08-21
+r401,u37,biz_195,3,"It was okay, nothing special.",2023-03-30
+r402,u28,biz_116,1,Would not recommend at all.,2024-01-15
+r403,u121,biz_54,2,Very disappointed with the quality.,2024-07-01
+r404,u161,biz_143,1,Worst experience ever.,2023-11-09
+r405,u262,biz_152,4,One of the best experiences I've had.,2023-01-04
+r406,u246,biz_27,4,Great customer service and friendly staff.,2023-11-30
+r407,u288,biz_147,5,Great customer service and friendly staff.,2025-03-14
+r408,u147,biz_90,2,Worst experience ever.,2022-11-23
+r409,u20,biz_161,4,Absolutely loved it! Highly recommend.,2024-05-04
+r410,u62,biz_188,4,Delicious and fantastic atmosphere.,2023-08-30
+r411,u91,biz_130,2,Very disappointed with the quality.,2023-03-04
+r412,u180,biz_103,1,Would not recommend at all.,2024-07-19
+r413,u147,biz_29,1,Bad food and dirty environment.,2025-03-28
+r414,u153,biz_28,4,Absolutely loved it! Highly recommend.,2022-12-18
+r415,u3,biz_1,2,Terrible service and rude staff.,2024-12-29
+r416,u292,biz_81,2,Worst experience ever.,2022-10-10
+r417,u137,biz_60,4,Absolutely loved it! Highly recommend.,2024-06-03
+r418,u258,biz_86,4,Delicious and fantastic atmosphere.,2023-02-20
+r419,u139,biz_50,3,Neither good nor bad.,2023-05-19
+r420,u296,biz_134,3,Neither good nor bad.,2023-06-13
+r421,u243,biz_70,3,"It was okay, nothing special.",2024-05-30
+r422,u132,biz_162,3,Neither good nor bad.,2024-03-10
+r423,u98,biz_167,1,Would not recommend at all.,2023-03-07
+r424,u247,biz_81,5,Amazing service and food.,2025-03-21
+r425,u285,biz_18,4,Amazing service and food.,2024-02-26
+r426,u164,biz_119,5,Amazing service and food.,2025-01-07
+r427,u263,biz_20,4,Amazing service and food.,2024-10-21
+r428,u230,biz_102,4,Delicious and fantastic atmosphere.,2025-02-28
+r429,u298,biz_103,5,Amazing service and food.,2023-10-03
+r430,u253,biz_55,5,Amazing service and food.,2023-01-31
+r431,u152,biz_56,1,Would not recommend at all.,2024-05-16
+r432,u149,biz_86,1,Very disappointed with the quality.,2024-03-14
+r433,u145,biz_90,3,Neither good nor bad.,2023-06-01
+r434,u179,biz_26,3,Neither good nor bad.,2022-11-20
+r435,u30,biz_92,3,Neither good nor bad.,2024-06-11
+r436,u126,biz_54,5,Delicious and fantastic atmosphere.,2023-06-05
+r437,u73,biz_10,1,Worst experience ever.,2022-09-22
+r438,u268,biz_7,4,Amazing service and food.,2025-02-20
+r439,u134,biz_168,4,Amazing service and food.,2023-10-27
+r440,u107,biz_164,4,One of the best experiences I've had.,2022-06-18
+r441,u177,biz_174,4,Amazing service and food.,2024-10-18
+r442,u49,biz_72,1,Very disappointed with the quality.,2024-07-04
+r443,u254,biz_32,5,Great customer service and friendly staff.,2023-05-19
+r444,u195,biz_4,3,Mediocre service but acceptable.,2022-09-03
+r445,u230,biz_125,3,Just decent for the price.,2024-04-23
+r446,u45,biz_180,1,Worst experience ever.,2023-05-12
+r447,u28,biz_95,1,Worst experience ever.,2023-05-15
+r448,u219,biz_183,4,Absolutely loved it! Highly recommend.,2023-04-04
+r449,u139,biz_16,5,One of the best experiences I've had.,2024-10-27
+r450,u253,biz_33,3,"It was okay, nothing special.",2024-05-24
+r451,u272,biz_61,4,One of the best experiences I've had.,2024-04-30
+r452,u97,biz_105,4,One of the best experiences I've had.,2023-02-12
+r453,u193,biz_146,3,Average experience.,2022-09-24
+r454,u216,biz_185,5,Amazing service and food.,2024-05-07
+r455,u23,biz_178,5,Amazing service and food.,2024-12-18
+r456,u18,biz_129,2,Very disappointed with the quality.,2023-03-24
+r457,u30,biz_102,2,Worst experience ever.,2024-07-22
+r458,u298,biz_66,4,Great customer service and friendly staff.,2024-08-06
+r459,u2,biz_67,4,One of the best experiences I've had.,2022-08-08
+r460,u37,biz_78,1,Bad food and dirty environment.,2022-07-19
+r461,u71,biz_82,3,Neither good nor bad.,2024-01-08
+r462,u55,biz_79,3,"It was okay, nothing special.",2025-04-20
+r463,u90,biz_72,1,Terrible service and rude staff.,2024-05-29
+r464,u257,biz_159,3,Mediocre service but acceptable.,2022-12-24
+r465,u65,biz_77,5,Delicious and fantastic atmosphere.,2023-07-18
+r466,u55,biz_187,1,Bad food and dirty environment.,2023-06-10
+r467,u49,biz_131,2,Worst experience ever.,2023-01-16
+r468,u165,biz_39,1,Very disappointed with the quality.,2024-06-12
+r469,u111,biz_178,1,Bad food and dirty environment.,2024-01-26
+r470,u196,biz_42,3,Neither good nor bad.,2023-08-15
+r471,u34,biz_47,5,Amazing service and food.,2023-08-14
+r472,u131,biz_105,3,Mediocre service but acceptable.,2023-08-31
+r473,u96,biz_32,3,Average experience.,2023-06-04
+r474,u44,biz_66,1,Would not recommend at all.,2022-06-04
+r475,u204,biz_107,4,Great customer service and friendly staff.,2022-07-30
+r476,u286,biz_143,2,Very disappointed with the quality.,2023-12-29
+r477,u94,biz_73,3,Neither good nor bad.,2022-09-21
+r478,u20,biz_4,3,Mediocre service but acceptable.,2022-05-31
+r479,u257,biz_4,1,Terrible service and rude staff.,2023-04-20
+r480,u21,biz_75,4,One of the best experiences I've had.,2025-02-26
+r481,u216,biz_69,4,Amazing service and food.,2024-11-15
+r482,u84,biz_44,1,Very disappointed with the quality.,2024-06-02
+r483,u238,biz_53,1,Worst experience ever.,2024-04-23
+r484,u246,biz_189,3,Just decent for the price.,2023-04-16
+r485,u32,biz_22,2,Terrible service and rude staff.,2024-06-07
+r486,u280,biz_170,2,Terrible service and rude staff.,2023-01-22
+r487,u58,biz_175,1,Bad food and dirty environment.,2025-02-07
+r488,u100,biz_40,4,Absolutely loved it! Highly recommend.,2024-11-16
+r489,u110,biz_146,4,Amazing service and food.,2024-11-13
+r490,u180,biz_158,2,Terrible service and rude staff.,2024-08-24
+r491,u152,biz_50,1,Terrible service and rude staff.,2023-06-16
+r492,u87,biz_58,1,Bad food and dirty environment.,2025-02-25
+r493,u175,biz_153,5,One of the best experiences I've had.,2022-05-11
+r494,u285,biz_64,5,Delicious and fantastic atmosphere.,2025-03-25
+r495,u121,biz_166,2,Bad food and dirty environment.,2023-04-04
+r496,u119,biz_149,5,Great customer service and friendly staff.,2024-01-01
+r497,u207,biz_148,5,Amazing service and food.,2023-09-17
+r498,u141,biz_84,3,Neither good nor bad.,2023-12-28
+r499,u168,biz_98,5,Absolutely loved it! Highly recommend.,2024-08-18
+r500,u57,biz_115,2,Worst experience ever.,2024-01-19
+r501,u149,biz_182,1,Very disappointed with the quality.,2024-10-26
+r502,u11,biz_28,3,Neither good nor bad.,2024-07-06
+r503,u154,biz_146,1,Worst experience ever.,2024-09-05
+r504,u226,biz_118,3,Just decent for the price.,2023-07-23
+r505,u234,biz_182,1,Very disappointed with the quality.,2024-01-16
+r506,u38,biz_141,5,Absolutely loved it! Highly recommend.,2024-05-09
+r507,u11,biz_155,5,Great customer service and friendly staff.,2025-02-13
+r508,u223,biz_85,3,Just decent for the price.,2023-05-29
+r509,u205,biz_30,5,Amazing service and food.,2023-01-12
+r510,u248,biz_43,3,Just decent for the price.,2022-08-15
+r511,u94,biz_110,3,Just decent for the price.,2022-06-29
+r512,u173,biz_15,4,Amazing service and food.,2023-06-25
+r513,u151,biz_96,3,Average experience.,2023-06-22
+r514,u253,biz_107,1,Terrible service and rude staff.,2024-12-29
+r515,u219,biz_121,5,Absolutely loved it! Highly recommend.,2023-09-22
+r516,u246,biz_123,5,One of the best experiences I've had.,2023-07-15
+r517,u186,biz_89,3,Average experience.,2023-10-22
+r518,u237,biz_12,2,Very disappointed with the quality.,2023-08-18
+r519,u277,biz_64,2,Would not recommend at all.,2022-05-07
+r520,u139,biz_131,3,Just decent for the price.,2024-06-16
+r521,u59,biz_159,4,Delicious and fantastic atmosphere.,2025-01-08
+r522,u124,biz_137,1,Would not recommend at all.,2024-10-27
+r523,u51,biz_66,1,Very disappointed with the quality.,2024-04-08
+r524,u295,biz_26,4,Great customer service and friendly staff.,2024-12-28
+r525,u224,biz_184,5,Great customer service and friendly staff.,2022-06-24
+r526,u61,biz_127,4,Great customer service and friendly staff.,2022-11-04
+r527,u70,biz_2,1,Worst experience ever.,2023-01-15
+r528,u212,biz_2,2,Very disappointed with the quality.,2023-02-13
+r529,u167,biz_50,4,Absolutely loved it! Highly recommend.,2022-09-07
+r530,u74,biz_51,4,One of the best experiences I've had.,2022-08-06
+r531,u85,biz_132,2,Would not recommend at all.,2022-09-14
+r532,u64,biz_178,1,Terrible service and rude staff.,2023-04-20
+r533,u19,biz_99,1,Bad food and dirty environment.,2025-01-17
+r534,u275,biz_148,3,Neither good nor bad.,2022-09-28
+r535,u27,biz_37,1,Terrible service and rude staff.,2025-04-15
+r536,u86,biz_50,1,Bad food and dirty environment.,2025-01-22
+r537,u96,biz_155,2,Very disappointed with the quality.,2022-09-22
+r538,u6,biz_116,3,"It was okay, nothing special.",2022-12-09
+r539,u274,biz_52,2,Worst experience ever.,2023-02-22
+r540,u129,biz_162,2,Would not recommend at all.,2023-07-11
+r541,u54,biz_153,3,Mediocre service but acceptable.,2024-04-19
+r542,u168,biz_135,1,Worst experience ever.,2025-02-17
+r543,u33,biz_2,5,One of the best experiences I've had.,2024-01-08
+r544,u108,biz_26,4,Great customer service and friendly staff.,2023-03-06
+r545,u133,biz_176,2,Very disappointed with the quality.,2023-01-18
+r546,u30,biz_130,2,Terrible service and rude staff.,2023-10-05
+r547,u60,biz_80,3,Mediocre service but acceptable.,2022-11-18
+r548,u220,biz_170,4,One of the best experiences I've had.,2024-07-04
+r549,u168,biz_107,1,Terrible service and rude staff.,2024-09-10
+r550,u211,biz_58,4,Delicious and fantastic atmosphere.,2025-01-03
+r551,u48,biz_198,5,Amazing service and food.,2023-08-02
+r552,u37,biz_29,1,Would not recommend at all.,2023-12-15
+r553,u281,biz_126,3,Neither good nor bad.,2023-09-06
+r554,u80,biz_194,2,Very disappointed with the quality.,2023-07-19
+r555,u287,biz_165,5,Absolutely loved it! Highly recommend.,2024-12-22
+r556,u85,biz_174,2,Very disappointed with the quality.,2024-10-21
+r557,u264,biz_79,1,Would not recommend at all.,2024-05-08
+r558,u51,biz_97,3,"It was okay, nothing special.",2023-05-31
+r559,u186,biz_175,4,Amazing service and food.,2022-07-02
+r560,u66,biz_42,2,Terrible service and rude staff.,2025-03-25
+r561,u44,biz_100,1,Very disappointed with the quality.,2023-06-02
+r562,u63,biz_190,2,Would not recommend at all.,2022-08-08
+r563,u1,biz_143,1,Terrible service and rude staff.,2025-04-01
+r564,u10,biz_124,1,Terrible service and rude staff.,2024-09-27
+r565,u8,biz_141,2,Terrible service and rude staff.,2024-05-26
+r566,u298,biz_187,5,Amazing service and food.,2024-03-01
+r567,u208,biz_3,1,Terrible service and rude staff.,2024-07-21
+r568,u147,biz_24,5,Delicious and fantastic atmosphere.,2024-04-28
+r569,u279,biz_186,2,Terrible service and rude staff.,2025-03-19
+r570,u24,biz_156,2,Bad food and dirty environment.,2024-05-06
+r571,u108,biz_36,3,Neither good nor bad.,2023-03-25
+r572,u46,biz_33,1,Worst experience ever.,2022-10-06
+r573,u77,biz_58,4,Amazing service and food.,2024-12-19
+r574,u250,biz_96,2,Would not recommend at all.,2024-05-13
+r575,u80,biz_199,1,Would not recommend at all.,2022-08-21
+r576,u133,biz_186,1,Would not recommend at all.,2022-09-29
+r577,u210,biz_127,4,One of the best experiences I've had.,2022-09-20
+r578,u146,biz_11,2,Worst experience ever.,2025-04-04
+r579,u114,biz_131,3,Average experience.,2024-11-20
+r580,u197,biz_190,1,Worst experience ever.,2024-10-06
+r581,u267,biz_82,3,"It was okay, nothing special.",2024-04-21
+r582,u155,biz_33,5,One of the best experiences I've had.,2024-02-15
+r583,u110,biz_178,4,Great customer service and friendly staff.,2025-01-07
+r584,u212,biz_111,3,Mediocre service but acceptable.,2023-10-08
+r585,u269,biz_155,1,Terrible service and rude staff.,2024-05-18
+r586,u30,biz_151,1,Terrible service and rude staff.,2022-12-12
+r587,u126,biz_40,4,Absolutely loved it! Highly recommend.,2025-04-06
+r588,u248,biz_176,2,Very disappointed with the quality.,2022-11-20
+r589,u59,biz_101,3,Neither good nor bad.,2022-09-12
+r590,u131,biz_101,2,Terrible service and rude staff.,2022-06-22
+r591,u41,biz_79,4,Delicious and fantastic atmosphere.,2023-08-30
+r592,u96,biz_46,3,Neither good nor bad.,2022-05-01
+r593,u271,biz_147,5,Amazing service and food.,2022-07-29
+r594,u84,biz_167,2,Worst experience ever.,2025-02-27
+r595,u293,biz_140,1,Would not recommend at all.,2023-02-17
+r596,u85,biz_101,2,Would not recommend at all.,2023-02-10
+r597,u126,biz_43,4,Amazing service and food.,2022-08-14
+r598,u142,biz_19,2,Worst experience ever.,2024-05-20
+r599,u122,biz_38,1,Very disappointed with the quality.,2024-02-21
+r600,u154,biz_137,5,Delicious and fantastic atmosphere.,2023-01-30
+r601,u298,biz_80,1,Terrible service and rude staff.,2024-09-30
+r602,u106,biz_156,5,Delicious and fantastic atmosphere.,2024-02-23
+r603,u262,biz_12,4,Great customer service and friendly staff.,2022-06-18
+r604,u222,biz_90,1,Very disappointed with the quality.,2024-06-06
+r605,u73,biz_104,1,Worst experience ever.,2023-04-22
+r606,u280,biz_117,5,One of the best experiences I've had.,2025-04-27
+r607,u217,biz_116,2,Terrible service and rude staff.,2022-08-15
+r608,u128,biz_104,1,Would not recommend at all.,2023-11-11
+r609,u146,biz_114,3,Average experience.,2024-02-07
+r610,u167,biz_98,3,Neither good nor bad.,2024-05-26
+r611,u52,biz_77,1,Terrible service and rude staff.,2023-12-21
+r612,u297,biz_121,1,Terrible service and rude staff.,2023-08-14
+r613,u102,biz_162,1,Very disappointed with the quality.,2023-09-17
+r614,u213,biz_4,5,Absolutely loved it! Highly recommend.,2023-09-28
+r615,u145,biz_182,2,Very disappointed with the quality.,2024-03-03
+r616,u8,biz_118,1,Terrible service and rude staff.,2022-09-23
+r617,u16,biz_157,4,Amazing service and food.,2023-06-21
+r618,u17,biz_43,1,Would not recommend at all.,2024-02-18
+r619,u228,biz_69,4,Absolutely loved it! Highly recommend.,2024-01-25
+r620,u238,biz_195,3,Average experience.,2024-09-29
+r621,u60,biz_112,4,One of the best experiences I've had.,2025-02-08
+r622,u268,biz_25,2,Terrible service and rude staff.,2023-02-28
+r623,u276,biz_157,1,Terrible service and rude staff.,2025-01-31
+r624,u40,biz_34,5,Amazing service and food.,2025-01-25
+r625,u139,biz_185,2,Bad food and dirty environment.,2025-03-07
+r626,u58,biz_139,5,Absolutely loved it! Highly recommend.,2022-08-02
+r627,u71,biz_180,5,Great customer service and friendly staff.,2023-02-12
+r628,u73,biz_147,3,Mediocre service but acceptable.,2024-10-03
+r629,u191,biz_150,5,Amazing service and food.,2025-03-14
+r630,u190,biz_198,4,Delicious and fantastic atmosphere.,2022-11-20
+r631,u281,biz_134,1,Terrible service and rude staff.,2022-08-24
+r632,u289,biz_78,4,Great customer service and friendly staff.,2022-12-25
+r633,u288,biz_94,2,Worst experience ever.,2022-08-27
+r634,u116,biz_54,1,Bad food and dirty environment.,2024-12-07
+r635,u221,biz_126,3,Average experience.,2024-11-02
+r636,u24,biz_140,4,Absolutely loved it! Highly recommend.,2024-01-01
+r637,u246,biz_109,2,Very disappointed with the quality.,2024-07-03
+r638,u226,biz_179,2,Terrible service and rude staff.,2022-10-21
+r639,u277,biz_40,2,Very disappointed with the quality.,2024-04-19
+r640,u217,biz_165,4,One of the best experiences I've had.,2022-07-24
+r641,u154,biz_63,5,Delicious and fantastic atmosphere.,2024-06-12
+r642,u29,biz_70,4,Absolutely loved it! Highly recommend.,2023-07-04
+r643,u9,biz_92,2,Very disappointed with the quality.,2024-03-01
+r644,u192,biz_147,5,Amazing service and food.,2024-10-28
+r645,u108,biz_168,5,Absolutely loved it! Highly recommend.,2024-11-12
+r646,u69,biz_51,3,Neither good nor bad.,2024-03-09
+r647,u37,biz_194,4,Amazing service and food.,2024-01-13
+r648,u29,biz_12,3,"It was okay, nothing special.",2024-10-30
+r649,u266,biz_38,5,Absolutely loved it! Highly recommend.,2024-01-21
+r650,u31,biz_6,4,One of the best experiences I've had.,2023-04-04
+r651,u262,biz_139,3,Mediocre service but acceptable.,2023-12-29
+r652,u64,biz_194,5,Amazing service and food.,2024-07-06
+r653,u297,biz_192,1,Very disappointed with the quality.,2022-07-06
+r654,u96,biz_108,4,Amazing service and food.,2025-02-10
+r655,u209,biz_63,4,Great customer service and friendly staff.,2023-10-11
+r656,u2,biz_42,5,Absolutely loved it! Highly recommend.,2022-09-17
+r657,u235,biz_15,4,Delicious and fantastic atmosphere.,2023-10-24
+r658,u260,biz_54,2,Would not recommend at all.,2022-12-31
+r659,u241,biz_180,4,Delicious and fantastic atmosphere.,2023-07-16
+r660,u58,biz_188,3,Just decent for the price.,2024-08-14
+r661,u251,biz_130,5,One of the best experiences I've had.,2024-11-27
+r662,u211,biz_37,4,One of the best experiences I've had.,2023-07-19
+r663,u266,biz_96,2,Bad food and dirty environment.,2023-07-16
+r664,u192,biz_151,2,Terrible service and rude staff.,2023-05-30
+r665,u61,biz_190,4,Great customer service and friendly staff.,2022-08-27
+r666,u37,biz_55,1,Bad food and dirty environment.,2022-12-04
+r667,u206,biz_70,3,"It was okay, nothing special.",2023-10-20
+r668,u246,biz_194,1,Very disappointed with the quality.,2022-04-29
+r669,u188,biz_50,4,Delicious and fantastic atmosphere.,2023-01-27
+r670,u195,biz_1,4,Great customer service and friendly staff.,2023-04-23
+r671,u138,biz_31,5,Amazing service and food.,2022-08-21
+r672,u228,biz_114,2,Very disappointed with the quality.,2024-11-13
+r673,u177,biz_17,2,Very disappointed with the quality.,2022-05-30
+r674,u26,biz_152,4,Amazing service and food.,2023-12-07
+r675,u79,biz_15,4,One of the best experiences I've had.,2022-12-02
+r676,u271,biz_38,5,Amazing service and food.,2025-03-06
+r677,u219,biz_65,2,Very disappointed with the quality.,2024-10-26
+r678,u123,biz_14,4,Great customer service and friendly staff.,2024-03-23
+r679,u258,biz_30,3,Mediocre service but acceptable.,2022-11-17
+r680,u189,biz_143,3,Just decent for the price.,2025-02-07
+r681,u199,biz_95,2,Would not recommend at all.,2023-01-19
+r682,u244,biz_6,3,Mediocre service but acceptable.,2024-01-11
+r683,u30,biz_11,2,Very disappointed with the quality.,2024-01-02
+r684,u253,biz_64,4,Great customer service and friendly staff.,2024-05-04
+r685,u153,biz_38,3,Neither good nor bad.,2023-05-26
+r686,u34,biz_63,1,Worst experience ever.,2022-08-10
+r687,u239,biz_140,3,"It was okay, nothing special.",2024-12-22
+r688,u121,biz_149,4,Delicious and fantastic atmosphere.,2024-07-14
+r689,u74,biz_36,4,Delicious and fantastic atmosphere.,2025-04-17
+r690,u273,biz_29,2,Bad food and dirty environment.,2023-09-19
+r691,u207,biz_79,1,Bad food and dirty environment.,2025-01-15
+r692,u160,biz_8,4,Delicious and fantastic atmosphere.,2023-02-06
+r693,u34,biz_113,4,Amazing service and food.,2023-09-01
+r694,u44,biz_27,1,Terrible service and rude staff.,2023-08-05
+r695,u220,biz_11,2,Would not recommend at all.,2023-08-02
+r696,u114,biz_106,5,Amazing service and food.,2023-10-22
+r697,u87,biz_105,5,Absolutely loved it! Highly recommend.,2025-01-30
+r698,u119,biz_61,1,Very disappointed with the quality.,2023-03-21
+r699,u153,biz_62,2,Very disappointed with the quality.,2024-10-03
+r700,u210,biz_163,4,One of the best experiences I've had.,2023-05-05
+r701,u178,biz_189,5,Great customer service and friendly staff.,2024-11-21
+r702,u260,biz_193,1,Very disappointed with the quality.,2023-02-25
+r703,u4,biz_21,4,One of the best experiences I've had.,2022-12-07
+r704,u31,biz_9,2,Would not recommend at all.,2023-06-04
+r705,u26,biz_3,5,Absolutely loved it! Highly recommend.,2023-12-04
+r706,u243,biz_193,4,One of the best experiences I've had.,2023-09-27
+r707,u108,biz_78,5,One of the best experiences I've had.,2024-01-13
+r708,u228,biz_152,2,Very disappointed with the quality.,2024-02-25
+r709,u239,biz_166,2,Worst experience ever.,2023-01-12
+r710,u41,biz_35,1,Worst experience ever.,2024-03-04
+r711,u81,biz_169,3,Just decent for the price.,2023-01-07
+r712,u258,biz_168,2,Bad food and dirty environment.,2024-03-23
+r713,u25,biz_187,2,Worst experience ever.,2023-11-04
+r714,u43,biz_143,5,Great customer service and friendly staff.,2024-01-22
+r715,u54,biz_153,1,Worst experience ever.,2022-10-18
+r716,u104,biz_62,3,Mediocre service but acceptable.,2025-03-07
+r717,u18,biz_47,2,Terrible service and rude staff.,2024-10-17
+r718,u168,biz_72,3,Average experience.,2025-01-11
+r719,u150,biz_149,5,Absolutely loved it! Highly recommend.,2022-07-03
+r720,u77,biz_148,3,"It was okay, nothing special.",2022-08-04
+r721,u179,biz_25,4,One of the best experiences I've had.,2023-08-13
+r722,u192,biz_157,5,Great customer service and friendly staff.,2024-03-20
+r723,u257,biz_25,2,Worst experience ever.,2025-04-13
+r724,u74,biz_147,3,"It was okay, nothing special.",2024-05-14
+r725,u287,biz_56,2,Bad food and dirty environment.,2025-03-20
+r726,u243,biz_187,1,Very disappointed with the quality.,2025-04-06
+r727,u187,biz_199,5,Great customer service and friendly staff.,2023-09-16
+r728,u90,biz_41,5,Delicious and fantastic atmosphere.,2022-07-18
+r729,u60,biz_79,2,Very disappointed with the quality.,2024-02-05
+r730,u20,biz_49,5,Great customer service and friendly staff.,2023-07-21
+r731,u94,biz_15,1,Worst experience ever.,2024-11-25
+r732,u155,biz_43,1,Terrible service and rude staff.,2025-01-09
+r733,u249,biz_113,3,Mediocre service but acceptable.,2023-12-02
+r734,u213,biz_71,3,Average experience.,2024-09-15
+r735,u286,biz_59,2,Very disappointed with the quality.,2024-09-14
+r736,u33,biz_16,3,Just decent for the price.,2024-07-25
+r737,u127,biz_44,5,Delicious and fantastic atmosphere.,2022-11-16
+r738,u49,biz_137,1,Very disappointed with the quality.,2023-10-09
+r739,u129,biz_159,2,Bad food and dirty environment.,2023-10-20
+r740,u242,biz_119,5,Great customer service and friendly staff.,2022-08-06
+r741,u264,biz_113,4,Delicious and fantastic atmosphere.,2023-08-24
+r742,u124,biz_24,2,Would not recommend at all.,2022-10-15
+r743,u250,biz_84,5,Amazing service and food.,2024-07-22
+r744,u297,biz_72,1,Terrible service and rude staff.,2024-02-05
+r745,u156,biz_133,2,Worst experience ever.,2024-07-19
+r746,u16,biz_19,5,Delicious and fantastic atmosphere.,2024-11-16
+r747,u173,biz_56,4,Absolutely loved it! Highly recommend.,2025-04-07
+r748,u1,biz_192,5,One of the best experiences I've had.,2023-10-03
+r749,u159,biz_122,2,Would not recommend at all.,2023-03-11
+r750,u216,biz_188,2,Very disappointed with the quality.,2024-08-26
+r751,u233,biz_126,1,Terrible service and rude staff.,2024-05-29
+r752,u73,biz_175,2,Worst experience ever.,2023-01-14
+r753,u275,biz_15,3,Just decent for the price.,2024-04-17
+r754,u16,biz_74,5,Delicious and fantastic atmosphere.,2023-03-07
+r755,u25,biz_17,1,Very disappointed with the quality.,2023-02-25
+r756,u239,biz_31,4,Delicious and fantastic atmosphere.,2025-03-18
+r757,u170,biz_104,1,Bad food and dirty environment.,2024-04-23
+r758,u172,biz_169,2,Very disappointed with the quality.,2023-12-08
+r759,u227,biz_61,2,Bad food and dirty environment.,2024-06-26
+r760,u44,biz_98,2,Very disappointed with the quality.,2022-08-28
+r761,u22,biz_121,3,Neither good nor bad.,2023-05-19
+r762,u170,biz_101,1,Very disappointed with the quality.,2024-02-26
+r763,u31,biz_154,1,Would not recommend at all.,2023-11-04
+r764,u193,biz_177,2,Worst experience ever.,2022-06-12
+r765,u229,biz_106,5,Absolutely loved it! Highly recommend.,2024-09-22
+r766,u134,biz_106,2,Would not recommend at all.,2023-08-23
+r767,u37,biz_125,2,Worst experience ever.,2025-02-11
+r768,u147,biz_60,2,Worst experience ever.,2024-03-25
+r769,u225,biz_135,5,Absolutely loved it! Highly recommend.,2024-09-16
+r770,u227,biz_133,1,Would not recommend at all.,2025-04-11
+r771,u27,biz_174,3,Average experience.,2023-12-22
+r772,u1,biz_171,5,Absolutely loved it! Highly recommend.,2023-06-01
+r773,u191,biz_112,1,Bad food and dirty environment.,2024-08-08
+r774,u88,biz_9,4,Great customer service and friendly staff.,2023-09-22
+r775,u259,biz_82,2,Would not recommend at all.,2025-04-07
+r776,u91,biz_27,1,Bad food and dirty environment.,2023-02-13
+r777,u235,biz_104,2,Bad food and dirty environment.,2024-03-24
+r778,u257,biz_113,4,Delicious and fantastic atmosphere.,2022-10-07
+r779,u23,biz_83,4,Absolutely loved it! Highly recommend.,2024-08-29
+r780,u57,biz_56,3,Neither good nor bad.,2025-04-28
+r781,u155,biz_157,1,Worst experience ever.,2023-10-03
+r782,u157,biz_84,5,Amazing service and food.,2025-03-03
+r783,u103,biz_62,1,Terrible service and rude staff.,2024-03-16
+r784,u239,biz_184,2,Bad food and dirty environment.,2024-05-23
+r785,u283,biz_126,1,Terrible service and rude staff.,2022-11-23
+r786,u247,biz_51,4,Absolutely loved it! Highly recommend.,2025-03-25
+r787,u264,biz_152,5,Delicious and fantastic atmosphere.,2023-12-23
+r788,u125,biz_158,4,Great customer service and friendly staff.,2025-02-21
+r789,u221,biz_74,2,Worst experience ever.,2023-11-27
+r790,u160,biz_144,5,Amazing service and food.,2024-01-10
+r791,u90,biz_45,5,Great customer service and friendly staff.,2023-06-02
+r792,u81,biz_69,1,Bad food and dirty environment.,2023-12-04
+r793,u163,biz_199,3,Mediocre service but acceptable.,2024-02-04
+r794,u167,biz_88,1,Would not recommend at all.,2024-08-09
+r795,u177,biz_148,1,Terrible service and rude staff.,2024-09-21
+r796,u24,biz_147,1,Bad food and dirty environment.,2024-07-26
+r797,u3,biz_37,5,Delicious and fantastic atmosphere.,2022-08-19
+r798,u77,biz_6,1,Terrible service and rude staff.,2022-10-14
+r799,u201,biz_63,5,Delicious and fantastic atmosphere.,2024-07-17
+r800,u97,biz_166,3,Average experience.,2022-11-12
+r801,u88,biz_13,1,Worst experience ever.,2022-08-06
+r802,u223,biz_158,5,One of the best experiences I've had.,2023-12-25
+r803,u198,biz_72,4,Delicious and fantastic atmosphere.,2022-12-04
+r804,u98,biz_120,1,Bad food and dirty environment.,2022-10-20
+r805,u98,biz_12,1,Bad food and dirty environment.,2025-02-01
+r806,u130,biz_1,2,Terrible service and rude staff.,2024-03-11
+r807,u147,biz_11,5,Delicious and fantastic atmosphere.,2024-05-18
+r808,u144,biz_29,3,Average experience.,2024-03-03
+r809,u1,biz_65,4,Absolutely loved it! Highly recommend.,2022-12-15
+r810,u208,biz_20,1,Terrible service and rude staff.,2022-09-28
+r811,u38,biz_96,5,Great customer service and friendly staff.,2023-01-19
+r812,u38,biz_31,5,Delicious and fantastic atmosphere.,2024-07-24
+r813,u118,biz_143,1,Bad food and dirty environment.,2023-09-23
+r814,u284,biz_108,1,Terrible service and rude staff.,2023-04-18
+r815,u62,biz_121,2,Worst experience ever.,2025-04-04
+r816,u194,biz_32,5,Delicious and fantastic atmosphere.,2025-01-18
+r817,u67,biz_73,4,Absolutely loved it! Highly recommend.,2024-11-05
+r818,u192,biz_84,5,Absolutely loved it! Highly recommend.,2023-02-19
+r819,u200,biz_149,4,Great customer service and friendly staff.,2023-08-26
+r820,u291,biz_17,4,One of the best experiences I've had.,2022-05-11
+r821,u245,biz_112,2,Would not recommend at all.,2025-02-02
+r822,u234,biz_20,1,Terrible service and rude staff.,2024-02-07
+r823,u61,biz_70,1,Very disappointed with the quality.,2022-09-28
+r824,u295,biz_82,1,Would not recommend at all.,2023-01-28
+r825,u250,biz_100,5,Absolutely loved it! Highly recommend.,2023-08-10
+r826,u300,biz_179,5,Amazing service and food.,2023-07-10
+r827,u13,biz_35,5,Great customer service and friendly staff.,2024-11-18
+r828,u6,biz_160,5,Absolutely loved it! Highly recommend.,2022-10-02
+r829,u104,biz_63,4,Amazing service and food.,2024-02-22
+r830,u207,biz_131,1,Would not recommend at all.,2023-05-16
+r831,u29,biz_168,3,Average experience.,2023-08-10
+r832,u143,biz_162,1,Would not recommend at all.,2022-06-25
+r833,u101,biz_161,2,Would not recommend at all.,2023-05-31
+r834,u131,biz_119,2,Terrible service and rude staff.,2023-12-07
+r835,u32,biz_94,5,Great customer service and friendly staff.,2024-12-20
+r836,u262,biz_120,3,Neither good nor bad.,2025-04-07
+r837,u90,biz_4,3,Average experience.,2023-09-20
+r838,u71,biz_55,1,Terrible service and rude staff.,2024-10-28
+r839,u32,biz_29,1,Bad food and dirty environment.,2025-02-27
+r840,u221,biz_135,2,Terrible service and rude staff.,2024-11-14
+r841,u256,biz_53,1,Terrible service and rude staff.,2024-03-24
+r842,u231,biz_104,3,Average experience.,2024-04-20
+r843,u16,biz_136,2,Very disappointed with the quality.,2024-04-28
+r844,u294,biz_42,4,One of the best experiences I've had.,2024-04-14
+r845,u195,biz_19,5,One of the best experiences I've had.,2025-04-15
+r846,u132,biz_190,2,Very disappointed with the quality.,2023-01-05
+r847,u10,biz_117,3,"It was okay, nothing special.",2023-08-01
+r848,u100,biz_134,1,Very disappointed with the quality.,2022-12-29
+r849,u161,biz_170,3,Mediocre service but acceptable.,2023-11-14
+r850,u204,biz_171,1,Terrible service and rude staff.,2024-04-03
+r851,u278,biz_42,4,One of the best experiences I've had.,2023-07-07
+r852,u276,biz_33,5,Absolutely loved it! Highly recommend.,2023-06-29
+r853,u96,biz_136,3,Neither good nor bad.,2023-06-10
+r854,u274,biz_86,2,Terrible service and rude staff.,2022-07-15
+r855,u151,biz_187,4,Delicious and fantastic atmosphere.,2024-07-14
+r856,u152,biz_53,2,Very disappointed with the quality.,2024-03-17
+r857,u181,biz_2,1,Would not recommend at all.,2023-03-16
+r858,u126,biz_179,5,Great customer service and friendly staff.,2022-08-03
+r859,u98,biz_14,1,Would not recommend at all.,2025-03-03
+r860,u293,biz_104,1,Very disappointed with the quality.,2023-08-17
+r861,u111,biz_89,5,Delicious and fantastic atmosphere.,2024-08-30
+r862,u194,biz_51,5,Absolutely loved it! Highly recommend.,2025-01-06
+r863,u151,biz_181,2,Very disappointed with the quality.,2023-11-29
+r864,u212,biz_23,2,Worst experience ever.,2022-06-24
+r865,u260,biz_168,2,Worst experience ever.,2024-04-04
+r866,u60,biz_136,5,Delicious and fantastic atmosphere.,2024-01-13
+r867,u268,biz_95,4,Delicious and fantastic atmosphere.,2023-09-19
+r868,u120,biz_193,1,Very disappointed with the quality.,2022-09-28
+r869,u237,biz_149,5,One of the best experiences I've had.,2023-09-19
+r870,u277,biz_130,2,Would not recommend at all.,2023-02-02
+r871,u269,biz_123,2,Bad food and dirty environment.,2024-07-10
+r872,u283,biz_96,4,Absolutely loved it! Highly recommend.,2024-11-30
+r873,u42,biz_32,3,Just decent for the price.,2022-11-09
+r874,u48,biz_138,1,Terrible service and rude staff.,2025-02-28
+r875,u26,biz_45,1,Worst experience ever.,2024-05-03
+r876,u86,biz_164,4,Amazing service and food.,2022-06-26
+r877,u260,biz_178,5,One of the best experiences I've had.,2024-06-09
+r878,u36,biz_30,1,Terrible service and rude staff.,2022-08-24
+r879,u3,biz_29,1,Bad food and dirty environment.,2024-07-15
+r880,u63,biz_18,3,Mediocre service but acceptable.,2024-06-23
+r881,u124,biz_3,4,Amazing service and food.,2025-02-05
+r882,u58,biz_118,5,Delicious and fantastic atmosphere.,2024-04-05
+r883,u25,biz_106,1,Terrible service and rude staff.,2023-06-02
+r884,u85,biz_110,3,Neither good nor bad.,2023-09-17
+r885,u133,biz_65,2,Terrible service and rude staff.,2024-01-31
+r886,u56,biz_50,3,Neither good nor bad.,2023-03-17
+r887,u87,biz_72,4,Absolutely loved it! Highly recommend.,2023-07-21
+r888,u272,biz_164,3,"It was okay, nothing special.",2022-08-29
+r889,u287,biz_61,3,Mediocre service but acceptable.,2023-12-14
+r890,u89,biz_38,4,Great customer service and friendly staff.,2023-11-24
+r891,u181,biz_172,2,Bad food and dirty environment.,2022-07-15
+r892,u255,biz_46,4,Delicious and fantastic atmosphere.,2023-07-30
+r893,u63,biz_7,1,Would not recommend at all.,2024-02-12
+r894,u81,biz_112,4,Delicious and fantastic atmosphere.,2023-09-21
+r895,u186,biz_97,3,"It was okay, nothing special.",2022-08-22
+r896,u197,biz_177,4,Delicious and fantastic atmosphere.,2023-06-28
+r897,u83,biz_121,2,Bad food and dirty environment.,2023-07-22
+r898,u26,biz_127,4,Absolutely loved it! Highly recommend.,2023-06-07
+r899,u227,biz_150,1,Bad food and dirty environment.,2024-04-29
+r900,u150,biz_188,4,Absolutely loved it! Highly recommend.,2022-05-26
+r901,u36,biz_35,2,Very disappointed with the quality.,2024-12-15
+r902,u46,biz_126,2,Very disappointed with the quality.,2024-10-19
+r903,u143,biz_85,3,Just decent for the price.,2022-08-12
+r904,u73,biz_114,2,Would not recommend at all.,2024-09-01
+r905,u25,biz_86,3,Neither good nor bad.,2022-05-30
+r906,u158,biz_181,1,Would not recommend at all.,2022-06-16
+r907,u234,biz_89,5,One of the best experiences I've had.,2022-06-18
+r908,u121,biz_97,1,Bad food and dirty environment.,2025-01-06
+r909,u57,biz_77,3,Neither good nor bad.,2023-03-12
+r910,u162,biz_31,1,Would not recommend at all.,2023-04-29
+r911,u2,biz_159,1,Bad food and dirty environment.,2024-06-30
+r912,u56,biz_56,2,Terrible service and rude staff.,2022-07-26
+r913,u71,biz_44,5,One of the best experiences I've had.,2024-03-03
+r914,u88,biz_151,4,Delicious and fantastic atmosphere.,2023-02-05
+r915,u233,biz_130,3,Mediocre service but acceptable.,2025-04-27
+r916,u110,biz_197,2,Would not recommend at all.,2025-02-23
+r917,u18,biz_147,5,Absolutely loved it! Highly recommend.,2024-11-16
+r918,u157,biz_53,2,Worst experience ever.,2024-11-21
+r919,u2,biz_109,3,"It was okay, nothing special.",2022-11-18
+r920,u53,biz_107,3,Average experience.,2024-06-18
+r921,u71,biz_151,5,Amazing service and food.,2022-07-05
+r922,u103,biz_183,3,Average experience.,2023-11-19
+r923,u221,biz_184,1,Very disappointed with the quality.,2025-01-31
+r924,u22,biz_25,5,Amazing service and food.,2023-12-11
+r925,u171,biz_138,5,Delicious and fantastic atmosphere.,2024-04-26
+r926,u57,biz_45,4,Absolutely loved it! Highly recommend.,2024-11-09
+r927,u167,biz_139,3,"It was okay, nothing special.",2022-07-16
+r928,u30,biz_77,2,Terrible service and rude staff.,2022-05-11
+r929,u231,biz_10,1,Very disappointed with the quality.,2025-03-07
+r930,u122,biz_95,5,Great customer service and friendly staff.,2022-11-24
+r931,u12,biz_160,1,Would not recommend at all.,2023-08-12
+r932,u71,biz_136,5,Amazing service and food.,2023-10-29
+r933,u131,biz_177,5,Amazing service and food.,2023-10-13
+r934,u46,biz_97,5,Delicious and fantastic atmosphere.,2023-11-15
+r935,u66,biz_128,1,Terrible service and rude staff.,2024-10-05
+r936,u297,biz_37,4,One of the best experiences I've had.,2022-11-11
+r937,u21,biz_49,1,Very disappointed with the quality.,2025-04-06
+r938,u247,biz_10,5,One of the best experiences I've had.,2023-08-26
+r939,u200,biz_62,3,Neither good nor bad.,2023-05-28
+r940,u168,biz_74,3,Mediocre service but acceptable.,2023-03-09
+r941,u65,biz_32,1,Terrible service and rude staff.,2025-02-04
+r942,u63,biz_116,4,Absolutely loved it! Highly recommend.,2024-02-12
+r943,u120,biz_94,1,Terrible service and rude staff.,2024-11-26
+r944,u14,biz_51,2,Worst experience ever.,2024-02-07
+r945,u264,biz_195,2,Worst experience ever.,2022-06-14
+r946,u63,biz_131,1,Worst experience ever.,2022-06-01
+r947,u87,biz_74,5,Absolutely loved it! Highly recommend.,2023-04-29
+r948,u206,biz_188,4,Delicious and fantastic atmosphere.,2022-05-14
+r949,u145,biz_150,5,Amazing service and food.,2023-10-21
+r950,u68,biz_128,5,Amazing service and food.,2023-08-25
+r951,u107,biz_95,5,Amazing service and food.,2025-02-24
+r952,u110,biz_60,2,Terrible service and rude staff.,2023-03-16
+r953,u178,biz_101,2,Bad food and dirty environment.,2025-03-22
+r954,u149,biz_183,1,Worst experience ever.,2022-05-24
+r955,u167,biz_2,4,Absolutely loved it! Highly recommend.,2022-06-06
+r956,u148,biz_171,2,Terrible service and rude staff.,2023-08-03
+r957,u151,biz_142,5,One of the best experiences I've had.,2023-01-27
+r958,u163,biz_66,5,Great customer service and friendly staff.,2023-04-05
+r959,u207,biz_154,4,Delicious and fantastic atmosphere.,2023-05-29
+r960,u20,biz_21,4,Great customer service and friendly staff.,2024-09-15
+r961,u233,biz_4,2,Would not recommend at all.,2024-05-25
+r962,u173,biz_132,4,One of the best experiences I've had.,2024-07-25
+r963,u163,biz_179,5,Great customer service and friendly staff.,2023-10-11
+r964,u219,biz_25,1,Worst experience ever.,2024-05-07
+r965,u225,biz_185,5,Great customer service and friendly staff.,2024-07-19
+r966,u115,biz_75,3,"It was okay, nothing special.",2022-06-17
+r967,u125,biz_16,3,Average experience.,2024-11-08
+r968,u5,biz_3,3,Mediocre service but acceptable.,2023-05-08
+r969,u34,biz_93,1,Worst experience ever.,2023-03-06
+r970,u253,biz_32,1,Bad food and dirty environment.,2024-11-18
+r971,u109,biz_135,2,Very disappointed with the quality.,2024-08-28
+r972,u13,biz_106,4,Absolutely loved it! Highly recommend.,2023-01-17
+r973,u166,biz_173,4,Amazing service and food.,2024-10-29
+r974,u17,biz_59,3,Mediocre service but acceptable.,2023-04-09
+r975,u114,biz_113,1,Worst experience ever.,2023-06-14
+r976,u36,biz_87,4,Absolutely loved it! Highly recommend.,2022-12-19
+r977,u5,biz_18,2,Worst experience ever.,2025-03-31
+r978,u231,biz_70,1,Worst experience ever.,2024-11-02
+r979,u244,biz_156,4,Absolutely loved it! Highly recommend.,2025-02-04
+r980,u133,biz_127,4,Great customer service and friendly staff.,2023-10-07
+r981,u251,biz_77,3,Neither good nor bad.,2022-06-19
+r982,u166,biz_169,4,Great customer service and friendly staff.,2024-05-24
+r983,u62,biz_128,3,Neither good nor bad.,2022-12-15
+r984,u159,biz_33,1,Would not recommend at all.,2024-07-13
+r985,u51,biz_87,4,One of the best experiences I've had.,2024-11-09
+r986,u172,biz_112,5,Delicious and fantastic atmosphere.,2023-07-14
+r987,u210,biz_128,3,Average experience.,2023-08-13
+r988,u187,biz_144,1,Worst experience ever.,2024-07-30
+r989,u212,biz_111,3,Mediocre service but acceptable.,2022-08-24
+r990,u226,biz_8,4,Delicious and fantastic atmosphere.,2023-03-12
+r991,u113,biz_93,3,"It was okay, nothing special.",2024-08-20
+r992,u173,biz_17,2,Worst experience ever.,2022-06-23
+r993,u108,biz_97,1,Bad food and dirty environment.,2024-07-07
+r994,u250,biz_182,2,Bad food and dirty environment.,2022-10-05
+r995,u277,biz_82,5,Amazing service and food.,2023-03-23
+r996,u150,biz_80,4,Great customer service and friendly staff.,2024-03-03
+r997,u173,biz_133,1,Worst experience ever.,2022-04-30
+r998,u210,biz_117,3,Just decent for the price.,2025-01-17
+r999,u33,biz_147,1,Would not recommend at all.,2022-08-15
+r1000,u177,biz_157,4,Great customer service and friendly staff.,2023-05-27
